@@ -1,0 +1,2 @@
+hello from input redirection
+second line

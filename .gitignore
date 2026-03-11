@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.exe
+a.out
+
+# Debugging / OS
+*.dSYM/
+*.swp
+*~
+
+# Common build dirs
+build/
+bin/
+dist/
+
+# Logs/temp
+*.log
+*.tmp
